@@ -1,0 +1,6 @@
+{
+  "name": "SYSTEM - Solo Leveling Habit Tracker",
+  "description": "Offline-first Solo Leveling PWA Habit Tracker with daily quests, level progression, stats, ranks, penalty system, and achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
